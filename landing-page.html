@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Female Fat Loss Blueprint - Transform Your Body & Mind</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #764ba2;
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .hero .description {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Book Preview Section */
+        .book-preview {
+            background: white;
+            padding: 80px 0;
+        }
+
+        .preview-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .book-image {
+            text-align: center;
+        }
+
+        .book-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .book-image img:hover {
+            transform: scale(1.05);
+        }
+
+        .book-details h2 {
+            font-size: 2.5rem;
+            color: #764ba2;
+            margin-bottom: 30px;
+        }
+
+        .book-details p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .features {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #764ba2;
+            margin-bottom: 50px;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.5rem;
+            color: #764ba2;
+            margin-bottom: 15px;
+        }
+
+        /* What's Inside Section */
+        .whats-inside {
+            background: white;
+            padding: 80px 0;
+        }
+
+        .whats-inside h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #764ba2;
+            margin-bottom: 50px;
+        }
+
+        .chapters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .chapter {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .chapter h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .testimonial {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .pricing h2 {
+            font-size: 2.5rem;
+            color: #764ba2;
+            margin-bottom: 20px;
+        }
+
+        .price-box {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 30px;
+            box-shadow: 0 15px 35px rgba(255, 107, 107, 0.3);
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            font-size: 1.5rem;
+            opacity: 0.7;
+        }
+
+        .current-price {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .price-subtext {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        /* Bonus Section */
+        .bonus {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .bonus h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #764ba2;
+            margin-bottom: 50px;
+        }
+
+        .bonus-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .bonus-item {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .bonus-value {
+            color: #ff6b6b;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .preview-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero .description {
+                font-size: 1rem;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Guarantee Badge */
+        .guarantee {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .guarantee h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Urgency Banner */
+        .urgency {
+            background: #ff4757;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Urgency Banner -->
+    <div class="urgency">
+        🔥 LIMITED TIME OFFER: Save 67% Today Only! 🔥
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Female Fat Loss Blueprint</div>
+                <a href="#pricing" class="cta-button">Get Your Copy Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="fade-in">The Female Fat Loss Blueprint</h1>
+            <p class="subtitle fade-in">Mind, Metabolism, and Movement</p>
+            <p class="description fade-in">
+                Discover the science-backed approach to sustainable weight loss designed specifically for women. 
+                Transform your relationship with food, optimize your metabolism, and create lasting results.
+            </p>
+            <a href="#pricing" class="cta-button">Start Your Transformation Today</a>
+        </div>
+    </section>
+
+    <!-- Book Preview Section -->
+    <section class="book-preview">
+        <div class="container">
+            <div class="preview-content">
+                <div class="book-image">
+                    <img src="download_c6ae1343.png" alt="The Female Fat Loss Blueprint Ebook Cover" />
+                </div>
+                <div class="book-details">
+                    <h2>Your Complete Guide to Female Fat Loss</h2>
+                    <p>Finally, a weight loss approach that understands the unique challenges women face. This comprehensive guide combines cutting-edge research with practical strategies you can implement today.</p>
+                    
+                    <ul class="features">
+                        <li>Science-based nutrition strategies for women</li>
+                        <li>Hormone-balancing meal plans and recipes</li>
+                        <li>Metabolism-boosting workout routines</li>
+                        <li>Mindset transformation techniques</li>
+                        <li>Sustainable lifestyle integration methods</li>
+                        <li>Step-by-step implementation guides</li>
+                    </ul>
+                    
+                    <a href="#pricing" class="cta-button">Get Instant Access</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>Transform Your Body and Mind</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span class="benefit-icon">🧠</span>
+                    <h3>Master Your Mindset</h3>
+                    <p>Break free from diet mentality and develop a healthy relationship with food and your body through proven psychological strategies.</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">⚡</span>
+                    <h3>Optimize Your Metabolism</h3>
+                    <p>Learn how to work with your female hormones and metabolism to burn fat efficiently without extreme restrictions.</p>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">💪</span>
+                    <h3>Move with Purpose</h3>
+                    <p>Discover exercise routines designed for women that build lean muscle, boost energy, and fit into your busy lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Inside Section -->
+    <section class="whats-inside">
+        <div class="container">
+            <h2>What's Inside the Blueprint</h2>
+            <div class="chapters">
+                <div class="chapter">
+                    <h3>Chapter 1: The Female Fat Loss Foundation</h3>
+                    <p>Understanding how women's bodies differ and why traditional diet advice fails. Learn the science behind female metabolism and hormones.</p>
+                </div>
+                <div class="chapter">
+                    <h3>Chapter 2: Mindset Mastery</h3>
+                    <p>Overcome emotional eating, build body confidence, and develop the mental tools for lasting transformation.</p>
+                </div>
+                <div class="chapter">
+                    <h3>Chapter 3: Metabolic Optimization</h3>
+                    <p>Nutrition strategies that work with your hormones, including meal timing, macronutrient balance, and supplement guidance.</p>
+                </div>
+                <div class="chapter">
+                    <h3>Chapter 4: Movement That Matters</h3>
+                    <p>Efficient workout protocols for busy women, including strength training, cardio, and flexibility routines.</p>
+                </div>
+                <div class="chapter">
+                    <h3>Chapter 5: Lifestyle Integration</h3>
+                    <p>How to maintain your results long-term, handle setbacks, and create sustainable healthy habits.</p>
+                </div>
+                <div class="chapter">
+                    <h3>Chapter 6: The 30-Day Action Plan</h3>
+                    <p>Your step-by-step roadmap to implementation with daily action items, meal plans, and workout schedules.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p class="testimonial-text">"I finally understand my body! Lost 25 pounds and kept it off for over a year. This isn't just another diet book - it's a complete lifestyle transformation."</p>
+                    <p class="testimonial-author">- Sarah M., Age 34</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"The mindset chapter alone was worth the price. I stopped the yo-yo dieting cycle and now have a healthy relationship with food for the first time in years."</p>
+                    <p class="testimonial-author">- Jennifer L., Age 41</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"As a busy mom, I needed something that fit my life. The workouts are efficient and the meal plans are family-friendly. Down 18 pounds and feeling amazing!"</p>
+                    <p class="testimonial-author">- Michelle K., Age 38</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="bonus">
+        <div class="container">
+            <h2>Exclusive Bonuses Included</h2>
+            <div class="bonus-items">
+                <div class="bonus-item">
+                    <div class="bonus-value">BONUS #1 ($47 Value)</div>
+                    <h3>14-Day Quick Start Guide</h3>
+                    <p>Jump-start your transformation with this condensed action plan that delivers results in just two weeks.</p>
+                </div>
+                <div class="bonus-item">
+                    <div class="bonus-value">BONUS #2 ($67 Value)</div>
+                    <h3>Hormone-Balancing Recipe Collection</h3>
+                    <p>50+ delicious recipes designed to support healthy hormones and accelerate fat loss.</p>
+                </div>
+                <div class="bonus-item">
+                    <div class="bonus-value">BONUS #3 ($37 Value)</div>
+                    <h3>Progress Tracking Workbook</h3>
+                    <p>Printable templates to track your measurements, workouts, meals, and mindset progress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2>Special Launch Price</h2>
+            <p>Everything you need to transform your body and mind:</p>
+            
+            <div class="price-box">
+                <div class="original-price">Regular Price: $97</div>
+                <div class="current-price">$29</div>
+                <div class="price-subtext">Limited Time Only</div>
+                <a href="#" class="cta-button" onclick="purchaseEbook()">Get Instant Access Now</a>
+            </div>
+
+            <div class="guarantee">
+                <h3>🛡️ 60-Day Money-Back Guarantee</h3>
+                <p>Try the Female Fat Loss Blueprint risk-free. If you're not completely satisfied, get your money back.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Female Fat Loss Blueprint. All rights reserved.</p>
+            <p>Transform your body. Transform your life.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Fade in animation on scroll
+        function fadeInOnScroll() {
+            const elements = document.querySelectorAll('.benefit-card, .chapter, .testimonial');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('fade-in');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', fadeInOnScroll);
+
+        // Purchase function (placeholder)
+        function purchaseEbook() {
+            alert('Thank you for your interest! In a real implementation, this would redirect to a payment processor like Stripe, PayPal, or your preferred e-commerce platform.');
+            // In real implementation, redirect to payment processor:
+            // window.location.href = 'https://your-payment-processor.com/checkout';
+        }
+
+        // Countdown timer (optional)
+        function startCountdown() {
+            const countdownElement = document.createElement('div');
+            countdownElement.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                background: #ff4757;
+                color: white;
+                padding: 15px;
+                border-radius: 10px;
+                font-weight: bold;
+                z-index: 1000;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            `;
+            
+            let timeLeft = 24 * 60 * 60; // 24 hours in seconds
+            
+            function updateCountdown() {
+                const hours = Math.floor(timeLeft / 3600);
+                const minutes = Math.floor((timeLeft % 3600) / 60);
+                const seconds = timeLeft % 60;
+                
+                countdownElement.innerHTML = `
+                    🔥 Offer Ends In:<br>
+                    ${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}
+                `;
+                
+                if (timeLeft > 0) {
+                    timeLeft--;
+                } else {
+                    countdownElement.innerHTML = '🔥 Offer Expired!';
+                }
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            document.body.appendChild(countdownElement);
+        }
+
+        // Start countdown on page load
+        window.addEventListener('load', startCountdown);
+    </script>
+</body>
+</html>
